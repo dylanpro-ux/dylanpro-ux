@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hola, soy [Tu Nombre] 👋
 
-<!--
-**dylanpro-ux/dylanpro-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Desarrollador Web Frontend en Crecimiento
+Me especializo en crear interfaces modernas y funcionales para negocios locales. Mi objetivo es ayudar a emprendimientos a dar el salto de soluciones simples (como Linktree) a sitios web profesionales y personalizados.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 En qué me enfoco:
+* **Diseño Mobile-First:** Sitios web que se ven perfectos en cualquier celular.
+* **Soluciones Gastronómicas:** Menús digitales interactivos y limpios.
+* **Landing Pages:** Páginas directas para captar clientes.
+
+## 🛠 Mi Stack actual (en aprendizaje constante):
+* HTML5 | CSS3 | JavaScript (Básico) | Git & GitHub
+
+---
+
+## 📂 Proyectos en Desarrollo:
+* **Digital Menu Template:** Un prototipo de menú para restaurantes con selección de sucursal.
+* **Personal Bio-Link:** Una alternativa profesional y propia a Linktree.
+
+---
+
+## 📫 Contacto:
+* 📧 Email: leonelldylanndiaz@gmail.com
+* 📸 Instagram: https://www.instagram.com/dylann_d7/
